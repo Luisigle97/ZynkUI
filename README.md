@@ -51,7 +51,7 @@ ZynkUI se instala en la tarjeta SD y no modifica la memoria interna de la consol
 
 ## Créditos
 
-ZynkUI es un proyecto de **[Luisigle97](https://github.com/Luisigle97)**. Gracias a quienes hacen posible el homebrew de 3DS:
+ZynkUI es un proyecto creado, diseñado y mantenido por **[Luisigle97](https://github.com/Luisigle97)**. Gracias a quienes hacen posible el homebrew de 3DS:
 
 - **[Luma3DS](https://github.com/LumaTeam/Luma3DS)** (LumaTeam) y **[Luma3DS-Spanish](https://github.com/LopezTutoriales/Luma3DS-Spanish)** (traducción al español, por LopezTutoriales). El código de nuestros cambios está en [`luma3ds-patch`](luma3ds-patch), con licencia GPLv3.
 - **[devkitPro](https://devkitpro.org)**: devkitARM, libctru, citro2d y citro3d.
