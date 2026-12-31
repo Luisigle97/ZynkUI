@@ -19,7 +19,7 @@
 - **Dibujo.** Lienzo nuevo con zoom, relleno, modo píxel, deshacer y rehacer. Tus dibujos se guardan en la SD.
 - **Moderación.** Los moderadores revisan los reportes desde la consola y llevan su insignia en la tarjeta y el chat.
 - **Mensajes nuevos.** Cada sala muestra cuántos te faltan por leer.
-- **Partidas en Google Drive.** Conecta tu cuenta con un código QR y respalda o restaura tus partidas. Cada una se guarda con el nombre del juego.
+- **Partidas en Google Drive.** Conecta tu cuenta con un código QR y respalda o restaura tus partidas. Cada una se guarda con el nombre del juego. [Guía con video](https://zynkui.online/drive-setup.html).
 
 La **5.8.2** también corrige el congelamiento al cambiar el marco de la tarjeta. Actualiza si tienes la 5.8.0.
 
