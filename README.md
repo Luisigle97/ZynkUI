@@ -1,0 +1,76 @@
+<div align="center">
+
+<img src="docs/logo.png" alt="ZynkUI" width="88">
+
+# ZynkUI
+
+**Un menú HOME nuevo para tu Nintendo 3DS y 2DS.**
+
+[**Descargar**](https://github.com/Luisigle97/ZynkUI/releases/latest/download/ZynkUI_Manager.cia) · [zynkui.online](https://zynkui.online/) · [Novedades](https://github.com/Luisigle97/ZynkUI/releases/latest) · [Informar de un error](https://github.com/Luisigle97/ZynkUI/issues/new/choose) · [English](#english)
+
+<img src="docs/pantallas/portada.png" alt="Los juegos en ZynkUI, en modo oscuro y claro" width="820">
+
+</div>
+
+## Lo nuevo de la 5.6
+
+- **Minimiza tus juegos.** Pulsa HOME, usa ZynkUI y vuelve a la partida donde la dejaste.
+- **Más rápido.** La lista, las imágenes, la tienda y la galería cargan en segundo plano.
+- **Logos, fondos y carátulas** para cada juego, y el sonido de su banner al pasar por encima.
+- **Tienda rediseñada.** Puedes seguir navegando mientras descargas.
+- **Plaza y amigos.** Mira quién está en línea y comparte fotos en el muro y en los chats.
+- **Cámara, galería y lector QR** renovados.
+- **Tutorial** la primera vez que lo abres.
+
+<table>
+<tr>
+<td align="center"><img src="docs/pantallas/pausa.png" alt="Juego en pausa" width="260"><br><b>Juego en pausa</b></td>
+<td align="center"><img src="docs/pantallas/tienda.png" alt="Tienda" width="260"><br><b>Tienda</b></td>
+<td align="center"><img src="docs/pantallas/plaza.png" alt="Plaza" width="260"><br><b>Plaza</b></td>
+</tr>
+<tr>
+<td align="center"><img src="docs/pantallas/galeria.png" alt="Galería de fotos" width="260"><br><b>Galería</b></td>
+<td align="center"><img src="docs/pantallas/sd.png" alt="Archivos de la SD" width="260"><br><b>Archivos de la SD</b></td>
+<td align="center"><img src="docs/pantallas/ajustes.png" alt="Ajustes" width="260"><br><b>Ajustes</b></td>
+</tr>
+</table>
+
+## Instalar
+
+Funciona en todas las consolas de la familia 3DS y 2DS, Old y New. Necesitas **Luma3DS 13.5**.
+
+1. Escanea el código con FBI, o copia [`ZynkUI_Manager.cia`](https://github.com/Luisigle97/ZynkUI/releases/latest/download/ZynkUI_Manager.cia) a la carpeta `cias` de la SD e instálalo.
+2. Abre **ZynkUI Manager** y elige **Instalar el menú HOME**.
+3. Reinicia la consola.
+
+<img src="docs/qr-zynkui-manager.png" alt="Código QR del instalador" width="150">
+
+ZynkUI se instala en la tarjeta SD y no modifica la memoria interna de la consola. Desde ZynkUI Manager puedes volver al menú de Nintendo cuando quieras.
+
+> Descarga ZynkUI solo desde **zynkui.online** o desde esta página. Cada versión publica su huella SHA-256 para que compruebes el archivo.
+
+## Créditos
+
+ZynkUI es un proyecto de **[Luisigle97](https://github.com/Luisigle97)**. Gracias a quienes hacen posible el homebrew de 3DS:
+
+- **[Luma3DS](https://github.com/LumaTeam/Luma3DS)** (LumaTeam) y **[Luma3DS-Spanish](https://github.com/LopezTutoriales/Luma3DS-Spanish)** (traducción al español, por LopezTutoriales). El código de nuestros cambios está en [`luma3ds-patch`](luma3ds-patch), con licencia GPLv3.
+- **[devkitPro](https://devkitpro.org)**: devkitARM, libctru, citro2d y citro3d.
+- **[Universal-Updater y Universal-DB](https://db.universal-team.net/)** (Universal-Team), catálogo de la tienda.
+- **[SteamGridDB](https://www.steamgriddb.com/)** y **[Libretro Thumbnails](https://thumbnails.libretro.com/)**, carátulas, logos y fondos.
+- **[ThemePlaza](https://themeplaza.art/)** y los autores de cada insignia.
+- **[Pretendo Network](https://pretendo.network/)**.
+- **[3DSident](https://github.com/joel16/3DSident)** (Joel16) y **[CyberCamera](https://github.com/Taifuoguru/CyberCamera)** (Taifuoguru), referencia para la información de consola y la cámara.
+- **[Checkpoint](https://github.com/BernardoGiordano/Checkpoint)** (Bernardo Giordano, FlagBrew) y **[JKSM](https://github.com/J-D-K/JKSM)** (J-D-K), carpetas de partidas compatibles.
+- **[3dsdb](https://github.com/hax0kartik/3dsdb)** (hax0kartik).
+- **[quirc](https://github.com/dlbeer/quirc)** (Daniel Beer), **[stb_image](https://github.com/nothings/stb)** (Sean Barrett), **[curl](https://curl.se/)**, **[Mbed TLS](https://github.com/Mbed-TLS/mbedtls)** y **[zlib](https://zlib.net/)**.
+- **[makerom](https://github.com/3DSGuy/Project_CTR)** (3DSGuy) y **bannertool** (Steveice10).
+
+## Aviso
+
+Proyecto no oficial, sin relación con Nintendo. No incluye juegos ni archivos con derechos de autor. Los nombres y las imágenes de los juegos pertenecen a sus dueños. Consulta [`NOTICE.md`](NOTICE.md) para la autoría y las condiciones de uso.
+
+## English
+
+ZynkUI is a new HOME menu for every Nintendo 3DS and 2DS. Pause a game with HOME and come back to it, browse homebrew while downloads run, chat with friends, and give each game its own logo and background.
+
+You need **Luma3DS 13.5**. Install [`ZynkUI_Manager.cia`](https://github.com/Luisigle97/ZynkUI/releases/latest/download/ZynkUI_Manager.cia) with FBI, open **ZynkUI Manager**, choose **Instalar el menú HOME** and restart. It lives on the SD card, and the Manager can switch it off at any time.

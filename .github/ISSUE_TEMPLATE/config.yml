@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Releases oficiales / Official Releases
+    url: https://github.com/Luisigle97/ZynkUI/releases/latest
+    about: Descarga la última versión estable y el código QR de ZynkUI Manager.

@@ -1,0 +1,396 @@
+diff --git a/arm9/source/config.c b/arm9/source/config.c
+index 7a20035..274d23b 100644
+--- a/arm9/source/config.c
++++ b/arm9/source/config.c
+@@ -87,6 +87,17 @@ static const char *keyNames[] = {
+     "CPad Derecha", "CPad Izquierda", "CPad Arriba", "CPad Abajo",
+ };
+ 
++static const char *keyNamesAlt[] = {
++    "A", "B", "Select", "Start", "Right", "Left", "Up", "Down", "R", "L", "X", "Y",
++    "?", "?",
++    "ZL", "ZR",
++    "?", "?", "?", "?",
++    "Touch",
++    "?", "?", "?",
++    "CStick Right", "CStick Left", "CStick Up", "CStick Down",
++    "CPad Right", "CPad Left", "CPad Up", "CPad Down",
++};
++
+ static int parseBoolOption(bool *out, const char *val)
+ {
+     *out = false;
+@@ -269,7 +280,7 @@ static int parseKeyComboOption(u32 *out, const char *val)
+ 
+         bool found = false;
+         for (size_t i = 0; i < sizeof(keyNames)/sizeof(keyNames[0]); i++) {
+-            if (strcasecmp(keyNames[i], name) == 0) {
++            if (strcasecmp(keyNames[i], name) == 0 || strcasecmp(keyNamesAlt[i], name) == 0) {
+                 found = true;
+                 keyCombo |= 1u << i;
+             }
+diff --git a/arm9/source/deliver_arg.c b/arm9/source/deliver_arg.c
+index d91d07c..1657539 100644
+--- a/arm9/source/deliver_arg.c
++++ b/arm9/source/deliver_arg.c
+@@ -306,3 +306,13 @@ bool configureHomebrewAutoboot(void)
+         commitDeliverArg();
+     return ret;
+ }
++
++bool forceHomebrewAutobootCtr(void)
++{
++    u8 *deliverArg = loadDeliverArg();
++    memset(deliverArg, 0, 0x1000);
++    bool ret = configureHomebrewAutobootCtr(deliverArg);
++    if (ret)
++        commitDeliverArg();
++    return ret;
++}
+diff --git a/arm9/source/deliver_arg.h b/arm9/source/deliver_arg.h
+index 02c1d84..a6d8425 100644
+--- a/arm9/source/deliver_arg.h
++++ b/arm9/source/deliver_arg.h
+@@ -35,3 +35,4 @@ bool hasValidTlncAutobootParams(void);
+ bool isTwlToCtrLaunch(void); // assumes TLNC block is valid
+ 
+ bool configureHomebrewAutoboot(void);
++bool forceHomebrewAutobootCtr(void);
+diff --git a/arm9/source/draw.c b/arm9/source/draw.c
+index 5e70081..61f0258 100644
+--- a/arm9/source/draw.c
++++ b/arm9/source/draw.c
+@@ -63,6 +63,27 @@ bool loadSplash(void)
+     return true;
+ }
+ 
++bool loadSplashNoWait(void)
++{
++    static const char *topSplashFile = "splash.bin",
++                      *bottomSplashFile = "splashbottom.bin";
++
++    bool isTopSplashValid = getFileSize(topSplashFile) == SCREEN_TOP_FBSIZE,
++         isBottomSplashValid = getFileSize(bottomSplashFile) == SCREEN_BOTTOM_FBSIZE;
++
++    if(!isTopSplashValid && !isBottomSplashValid) return false;
++
++    initScreens();
++
++    if(isTopSplashValid) isTopSplashValid = fileRead(fbs[1].top_left, topSplashFile, SCREEN_TOP_FBSIZE) == SCREEN_TOP_FBSIZE;
++    if(isBottomSplashValid) isBottomSplashValid = fileRead(fbs[1].bottom, bottomSplashFile, SCREEN_BOTTOM_FBSIZE) == SCREEN_BOTTOM_FBSIZE;
++
++    if(!isTopSplashValid && !isBottomSplashValid) return false;
++
++    swapFramebuffers(true);
++    return true;
++}
++
+ void drawCharacter(bool isTopScreen, u32 posX, u32 posY, u32 color, char character)
+ {
+     u8 *select = isTopScreen ? fbs[0].top_left : fbs[0].bottom;
+diff --git a/arm9/source/draw.h b/arm9/source/draw.h
+index c0f543d..7680c0e 100644
+--- a/arm9/source/draw.h
++++ b/arm9/source/draw.h
+@@ -46,6 +46,7 @@
+ #define DRAW_MAX_FORMATTED_STRING_SIZE  512
+ 
+ bool loadSplash(void);
++bool loadSplashNoWait(void);
+ void drawCharacter(bool isTopScreen, u32 posX, u32 posY, u32 color, char character);
+ u32 drawString(bool isTopScreen, u32 posX, u32 posY, u32 color, const char *string);
+ 
+diff --git a/arm9/source/main.c b/arm9/source/main.c
+index eb459d4..59a090e 100644
+--- a/arm9/source/main.c
++++ b/arm9/source/main.c
+@@ -184,6 +184,12 @@ void main(int argc, char **argv, u32 magicWord)
+     //Attempt to read the configuration file
+     needConfig = readConfig() ? MODIFY_CONFIGURATION : CREATE_CONFIGURATION;
+ 
++    // Flags de un solo uso escritos por el hook HOME de Rosalina / ZynkUI:
++    // - zynk_skip_autoboot.flag: arranca directo al Menu HOME original de Nintendo (ignorando SELECT)
++    // - zynk_home.flag: fuerza retorno directo a ZynkUI
++    bool zynkSkipAutoboot  = (needConfig != CREATE_CONFIGURATION) && fileDelete("zynk_skip_autoboot.flag");
++    bool zynkForceAutoboot = !zynkSkipAutoboot && (needConfig != CREATE_CONFIGURATION) && fileDelete("zynk_home.flag");
++
+     //Determine if this is a firmlaunch boot
+     if(bootType == FIRMLAUNCH)
+     {
+@@ -202,6 +208,11 @@ void main(int argc, char **argv, u32 magicWord)
+                 break;
+         }
+ 
++        if (zynkForceAutoboot && firmType == NATIVE_FIRM) {
++            forceHomebrewAutobootCtr();
++            if (MULTICONFIG(SPLASH) != 0) loadSplashNoWait();
++        }
++
+         nandType = (FirmwareSource)BOOTCFG_NAND;
+         emunandIndex = BOOTCFG_EMUINDEX;
+         isFirmProtEnabled = !BOOTCFG_NTRCARDBOOT;
+@@ -238,13 +249,18 @@ void main(int argc, char **argv, u32 magicWord)
+             goto boot;
+         }
+ 
+-        // Configure homebrew autoboot (if deliver arg ends up not containing anything)
+-        if (bootenv == 1 && MULTICONFIG(AUTOBOOTMODE) != 0)
++        // Configurar autoboot homebrew: respetar skip-autoboot (HOME+SELECT -> Menu HOME original)
++        if (zynkSkipAutoboot) {
++            // Omitir autoboot homebrew para entrar directo al Menu HOME original de Nintendo
++        } else if (zynkForceAutoboot) {
++            forceHomebrewAutobootCtr();
++            if (MULTICONFIG(SPLASH) != 0) loadSplashNoWait();
++        } else if (bootenv == 1 && MULTICONFIG(AUTOBOOTMODE) != 0)
+             configureHomebrewAutoboot();
+ 
+         /* Force the last used boot options if doing autolaunch from TWL, or unless a button is pressed
+-           or the no-forcing flag is set */
+-        if(validTlnc || !(pressed || BOOTCFG_NOFORCEFLAG))
++           or the no-forcing flag is set (nunca abrir menu Luma si HOME+SELECT esta mantenido) */
++        if(zynkSkipAutoboot || zynkForceAutoboot || validTlnc || !(pressed || BOOTCFG_NOFORCEFLAG))
+         {
+             nandType = (FirmwareSource)BOOTCFG_NAND;
+             emunandIndex = BOOTCFG_EMUINDEX;
+@@ -315,7 +331,11 @@ void main(int argc, char **argv, u32 magicWord)
+     }
+ 
+     // Set-up autoboot
+-    if (MULTICONFIG(AUTOBOOTMODE) != 0)
++    if (zynkSkipAutoboot) {
++        // Salto unico: arrancar Menu HOME original de Nintendo
++    } else if (zynkForceAutoboot)
++        forceHomebrewAutobootCtr();
++    else if (MULTICONFIG(AUTOBOOTMODE) != 0)
+         configureHomebrewAutoboot();
+ 
+     //If booting from CTRNAND, always use SysNAND
+diff --git a/sysmodules/rosalina/include/menu.h b/sysmodules/rosalina/include/menu.h
+index ad1e3f8..ba04025 100644
+--- a/sysmodules/rosalina/include/menu.h
++++ b/sysmodules/rosalina/include/menu.h
+@@ -92,6 +92,7 @@ bool menuCheckN3ds(void);
+ u32 menuCountItems(const Menu *menu);
+ 
+ MyThread *menuCreateThread(void);
++bool    menuIsOpen(void);
+ void    menuEnter(void);
+ void    menuLeave(void);
+ void    menuRequestClose(void);
+diff --git a/sysmodules/rosalina/include/menus/miscellaneous.h b/sysmodules/rosalina/include/menus/miscellaneous.h
+index 92fed1b..7bc584d 100644
+--- a/sysmodules/rosalina/include/menus/miscellaneous.h
++++ b/sysmodules/rosalina/include/menus/miscellaneous.h
+@@ -31,6 +31,7 @@
+ 
+ extern Menu miscellaneousMenu;
+ extern int lastNtpTzOffset;
++extern bool zynkHomeHookEnabled;
+ 
+ void MiscellaneousMenu_SwitchBoot3dsxTargetTitle(void);
+ void MiscellaneousMenu_ChangeMenuCombo(void);
+@@ -40,3 +41,4 @@ void MiscellaneousMenu_NullifyUserTimeOffset(void);
+ void MiscellaneousMenu_DumpDspFirm(void);
+ void MiscellaneousMenu_UpdateTemperatureUnitEntry(void);
+ void MiscellaneousMenu_ToggleTemperatureUnit(void);
++void MiscellaneousMenu_ToggleZynkHomeHook(void);
+diff --git a/sysmodules/rosalina/source/main.c b/sysmodules/rosalina/source/main.c
+index 375ad7f..3d22896 100644
+--- a/sysmodules/rosalina/source/main.c
++++ b/sysmodules/rosalina/source/main.c
+@@ -46,6 +46,9 @@
+ 
+ #include "task_runner.h"
+ #include "plugin.h"
++#include "pmdbgext.h"
++#include "luma_shared_config.h"
++#include "ifile.h"
+ 
+ bool isN3DS;
+ 
+@@ -236,6 +239,126 @@ static const ServiceManagerServiceEntry services[] = {
+     { NULL },
+ };
+ 
++static volatile bool zynkHomeTaskBusy = false;
++static u64 zynkLastHomeTick = 0;
++
++static inline bool zynkSameTid(u64 a, u64 b)
++{
++    return ((a ^ b) & ~0xF0000000ULL) == 0;
++}
++
++static void zynkWriteFlagFile(const char *path, const char marker[4])
++{
++    s64 out = 1;
++    svcGetSystemInfo(&out, 0x10000, 0x203);
++    FS_ArchiveID archiveId = (out != 0) ? ARCHIVE_SDMC : ARCHIVE_NAND_RW;
++
++    IFile file = {0};
++    u64 total = 0;
++
++    Result res = IFile_Open(&file, archiveId, fsMakePath(PATH_EMPTY, ""),
++                            fsMakePath(PATH_ASCII, path),
++                            FS_OPEN_CREATE | FS_OPEN_WRITE);
++    if (R_SUCCEEDED(res)) {
++        IFile_SetSize(&file, 4);
++        IFile_Write(&file, &total, marker, 4, FS_WRITE_FLUSH);
++        IFile_Flush(&file);
++        IFile_Close(&file);
++    }
++}
++
++static void zynkTriggerCleanReset(void)
++{
++    if (R_FAILED(APT_HardwareResetAsync())) {
++        if (R_SUCCEEDED(ptmSysmInit())) {
++            PTMSYSM_RebootAsync(0);
++            ptmSysmExit();
++        }
++    }
++}
++
++static void zynkHomeReturnTask(void *argdata)
++{
++    (void)argdata;
++
++    if (!zynkHomeHookEnabled || preTerminationRequested || menuShouldExit || menuIsOpen()) {
++        zynkLastHomeTick = 0;
++        zynkHomeTaskBusy = false;
++        return;
++    }
++
++    bool selectSeen = ((HID_PAD & KEY_SELECT) != 0);
++
++    bool inZynkUI = false;
++    FS_ProgramInfo progInfo;
++    u32 pid = 0, launchFlags = 0;
++    if (R_SUCCEEDED(PMDBG_GetCurrentAppInfo(&progInfo, &pid, &launchFlags))) {
++        if (zynkSameTid(progInfo.programId, 0x000400000F123400ULL) ||
++            zynkSameTid(progInfo.programId, Luma_SharedConfig->hbldr_3dsx_tid)) {
++            inZynkUI = true;
++        }
++    }
++
++    // Poll SELECT durante 250ms (10ms) para que tanto SELECT+HOME como HOME+SELECT
++    // abran siempre el Menu HOME original de Nintendo desde cualquier juego o desde ZynkUI!
++    if (!selectSeen) {
++        for (int step = 0; step < 25; ++step) {
++            svcSleepThread(10 * 1000 * 1000LL);
++            if (!zynkHomeHookEnabled || preTerminationRequested || menuShouldExit || menuIsOpen()) {
++                zynkLastHomeTick = 0;
++                zynkHomeTaskBusy = false;
++                return;
++            }
++            if ((HID_PAD & KEY_SELECT) != 0) {
++                selectSeen = true;
++                break;
++            }
++        }
++    }
++
++    if (selectSeen) {
++        if (!inZynkUI) {
++            bool hmRegistered = false;
++            if (R_SUCCEEDED(APT_IsRegistered(APPID_HOMEMENU, &hmRegistered)) && hmRegistered) {
++                zynkLastHomeTick = 0;
++                zynkHomeTaskBusy = false;
++                return;
++            }
++        }
++        static const char homeMarker[4] = { 'H', 'O', 'M', 'E' };
++        zynkWriteFlagFile("/luma/zynk_skip_autoboot.flag", homeMarker);
++        zynkTriggerCleanReset();
++        zynkHomeTaskBusy = false;
++        return;
++    }
++
++    if (inZynkUI) {
++        zynkLastHomeTick = 0;
++        zynkHomeTaskBusy = false;
++        return;
++    }
++
++    static const char zynkMarker[4] = { 'Z', 'Y', 'N', 'K' };
++    zynkWriteFlagFile("/luma/zynk_home.flag", zynkMarker);
++    zynkTriggerCleanReset();
++    zynkHomeTaskBusy = false;
++}
++
++static void handleHomeButtonNotification(u32 notificationId)
++{
++    (void)notificationId;
++    if (!zynkHomeHookEnabled || preTerminationRequested || menuShouldExit || menuIsOpen() || zynkHomeTaskBusy)
++        return;
++
++    u64 nowTick = svcGetSystemTick();
++    if (zynkLastHomeTick != 0 && (nowTick - zynkLastHomeTick) < (u64)SYSCLOCK_ARM11 * 2ULL)
++        return;
++    zynkLastHomeTick = nowTick;
++
++    zynkHomeTaskBusy = true;
++    TaskRunner_RunTask(zynkHomeReturnTask, NULL, 0);
++}
++
+ static const ServiceManagerNotificationEntry notifications[] = {
+     { 0x100 ,                       handleTermNotification                  },
+     { PTMNOTIFID_SLEEP_REQUESTED,   handleSleepNotification                 },
+@@ -245,6 +368,7 @@ static const ServiceManagerNotificationEntry notifications[] = {
+     { PTMNOTIFID_FULLY_WAKING_UP,   handleSleepNotification                 },
+     { PTMNOTIFID_FULLY_AWAKE,       handleSleepNotification                 },
+     { PTMNOTIFID_HALF_AWAKE,        handleSleepNotification                 },
++    { 0x204,                        handleHomeButtonNotification            },
+     { 0x213,                        handleShellNotification                 },
+     { 0x214,                        handleShellNotification                 },
+     { 0x1000,                       handleNextApplicationDebuggedByForce    },
+diff --git a/sysmodules/rosalina/source/menu.c b/sysmodules/rosalina/source/menu.c
+index 4b11023..7697879 100644
+--- a/sysmodules/rosalina/source/menu.c
++++ b/sysmodules/rosalina/source/menu.c
+@@ -396,6 +396,12 @@ void menuThreadMain(void)
+ }
+ 
+ static s32 menuRefCount = 0;
++
++bool menuIsOpen(void)
++{
++    return menuRefCount > 0;
++}
++
+ void menuEnter(void)
+ {
+     Draw_Lock();
+@@ -519,6 +525,7 @@ static void menuDraw(Menu *menu, u32 selected)
+     else
+         Draw_DrawFormattedString(SCREEN_BOT_WIDTH - 10 - SPACING_X * 19, SCREEN_BOT_HEIGHT - 20, COLOR_WHITE, "%19s", "");
+ 
++    Draw_DrawString(10, SCREEN_BOT_HEIGHT - 30, COLOR_WHITE, "by LopezTutoriales");
+     if(isRelease)
+         Draw_DrawFormattedString(10, SCREEN_BOT_HEIGHT - 20, COLOR_TITLE, "Luma3DS %s ESP", versionString);
+     else
+diff --git a/sysmodules/rosalina/source/menus/miscellaneous.c b/sysmodules/rosalina/source/menus/miscellaneous.c
+index 45db2c6..5af9560 100644
+--- a/sysmodules/rosalina/source/menus/miscellaneous.c
++++ b/sysmodules/rosalina/source/menus/miscellaneous.c
+@@ -74,11 +74,21 @@ Menu miscellaneousMenu = {
+         { "Anular compensacion horaria del usuario", METHOD, .method = &MiscellaneousMenu_NullifyUserTimeOffset },
+         { "Dumpear firmware DSP", METHOD, .method = &MiscellaneousMenu_DumpDspFirm },
+         { "Mostrar temperatura en Fahrenheit", METHOD, .method = &MiscellaneousMenu_ToggleTemperatureUnit },
++        { "Hook HOME ZynkUI: [ON] ", METHOD, .method = &MiscellaneousMenu_ToggleZynkHomeHook },
+         {},
+     }
+ };
+ 
+ int lastNtpTzOffset = 0;
++bool zynkHomeHookEnabled = true;
++
++void MiscellaneousMenu_ToggleZynkHomeHook(void)
++{
++    zynkHomeHookEnabled = !zynkHomeHookEnabled;
++    miscellaneousMenu.items[7].title = zynkHomeHookEnabled
++        ? "Hook HOME ZynkUI: [ON] "
++        : "Hook HOME ZynkUI: [OFF]";
++}
+ 
+ void MiscellaneousMenu_UpdateTemperatureUnitEntry(void)
+ {
