@@ -12,23 +12,26 @@
 
 </div>
 
-## Lo nuevo de la 5.7
+## Lo nuevo de la 5.8
 
-- **Carpetas nuevas.** La portada muestra sus juegos, y por dentro cada una tiene su color y su estilo.
-- **Wi-Fi rediseñado.** Red en uso, señal, tus 3 conexiones y prueba de Internet en una pantalla.
-- **Ajustes de la consola.** Abre los Ajustes originales de Nintendo desde ZynkUI.
+- **Inicio.** Iconos de juego en pausa y de favorito, y carpetas que puedes mover, cada una con su fondo.
+- **Plaza.** Estados, emojis, y tarjetas, salas y chats a tu gusto. Edita y borra tus mensajes, y bloquea a quien quieras.
+- **Dibujo.** Lienzo nuevo con zoom, relleno, modo píxel, deshacer y rehacer. Tus dibujos se guardan en la SD.
+- **Moderación.** Los moderadores revisan los reportes desde la consola.
 
 <table>
 <tr>
-<td align="center"><img src="docs/pantallas/carpetas.webp" alt="Carpeta abierta" width="260"><br><b>Carpetas</b></td>
-<td align="center"><img src="docs/pantallas/wifi.webp" alt="Pantalla de Wi-Fi" width="260"><br><b>Wi-Fi</b></td>
-<td align="center"><img src="docs/pantallas/consola.webp" alt="Ajustes de la consola" width="260"><br><b>Ajustes de la consola</b></td>
+<td align="center"><img src="docs/pantallas/favoritos.webp" alt="Juego favorito y carpetas" width="260"><br><b>Favoritos y carpetas</b></td>
+<td align="center"><img src="docs/pantallas/tarjetas.webp" alt="Amigos con su tarjeta" width="260"><br><b>Tarjetas y estados</b></td>
+<td align="center"><img src="docs/pantallas/salas.webp" alt="Aspecto de una sala" width="260"><br><b>Salas a tu gusto</b></td>
 </tr>
 </table>
 
 ## También en ZynkUI
 
 - **Minimiza tus juegos.** Pulsa HOME, usa ZynkUI y vuelve a la partida donde la dejaste.
+- **Carpetas** con su color, su estilo y sus juegos en la portada.
+- **Wi-Fi y ajustes.** Red, señal y conexiones en una pantalla, y acceso a los Ajustes originales de Nintendo.
 - **Más rápido.** La lista, las imágenes, la tienda y la galería cargan en segundo plano.
 - **Logos, fondos y carátulas** para cada juego, y el sonido de su banner al pasar por encima.
 - **Tienda rediseñada.** Puedes seguir navegando mientras descargas.
@@ -37,6 +40,11 @@
 - **Tutorial** la primera vez que lo abres.
 
 <table>
+<tr>
+<td align="center"><img src="docs/pantallas/carpetas.webp" alt="Carpeta abierta" width="260"><br><b>Carpetas</b></td>
+<td align="center"><img src="docs/pantallas/wifi.webp" alt="Pantalla de Wi-Fi" width="260"><br><b>Wi-Fi</b></td>
+<td align="center"><img src="docs/pantallas/consola.webp" alt="Ajustes de la consola" width="260"><br><b>Ajustes de la consola</b></td>
+</tr>
 <tr>
 <td align="center"><img src="docs/pantallas/pausa.webp" alt="Juego en pausa" width="260"><br><b>Juego en pausa</b></td>
 <td align="center"><img src="docs/pantallas/tienda.webp" alt="Tienda" width="260"><br><b>Tienda</b></td>
@@ -86,6 +94,6 @@ Proyecto no oficial, sin relación con Nintendo. No incluye juegos ni archivos c
 
 ## English
 
-ZynkUI is a new HOME menu for every Nintendo 3DS and 2DS. Pause a game with HOME and come back to it, browse homebrew while downloads run, chat with friends, and give each game its own logo and background.
+ZynkUI is a new HOME menu for every Nintendo 3DS and 2DS. Pause a game with HOME and come back to it, browse homebrew while downloads run, chat with friends, and give each game its own logo and background. Version 5.8 adds statuses, emojis, custom cards and rooms, movable folders and a new drawing canvas.
 
 You need **Luma3DS 13.5**. Install [`ZynkUI_Manager.cia`](https://github.com/Luisigle97/ZynkUI/releases/latest/download/ZynkUI_Manager.cia) with FBI, open **ZynkUI Manager**, choose **Instalar el menú HOME** and restart. It lives on the SD card, and the Manager can switch it off at any time.
