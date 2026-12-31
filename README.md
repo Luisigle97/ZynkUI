@@ -8,7 +8,7 @@
 
 [**Descargar**](https://github.com/Luisigle97/ZynkUI/releases/latest/download/ZynkUI_Manager.cia) · [zynkui.online](https://zynkui.online/) · [Novedades](https://github.com/Luisigle97/ZynkUI/releases/latest) · [Informar de un error](https://github.com/Luisigle97/ZynkUI/issues/new/choose) · [English](#english)
 
-<img src="docs/pantallas/portada.png" alt="Los juegos en ZynkUI, en modo oscuro y claro" width="820">
+<img src="docs/pantallas/portada.webp" alt="Los juegos en ZynkUI, en modo oscuro y claro" width="820">
 
 </div>
 
@@ -24,14 +24,14 @@
 
 <table>
 <tr>
-<td align="center"><img src="docs/pantallas/pausa.png" alt="Juego en pausa" width="260"><br><b>Juego en pausa</b></td>
-<td align="center"><img src="docs/pantallas/tienda.png" alt="Tienda" width="260"><br><b>Tienda</b></td>
-<td align="center"><img src="docs/pantallas/plaza.png" alt="Plaza" width="260"><br><b>Plaza</b></td>
+<td align="center"><img src="docs/pantallas/pausa.webp" alt="Juego en pausa" width="260"><br><b>Juego en pausa</b></td>
+<td align="center"><img src="docs/pantallas/tienda.webp" alt="Tienda" width="260"><br><b>Tienda</b></td>
+<td align="center"><img src="docs/pantallas/plaza.webp" alt="Plaza" width="260"><br><b>Plaza</b></td>
 </tr>
 <tr>
-<td align="center"><img src="docs/pantallas/galeria.png" alt="Galería de fotos" width="260"><br><b>Galería</b></td>
-<td align="center"><img src="docs/pantallas/sd.png" alt="Archivos de la SD" width="260"><br><b>Archivos de la SD</b></td>
-<td align="center"><img src="docs/pantallas/ajustes.png" alt="Ajustes" width="260"><br><b>Ajustes</b></td>
+<td align="center"><img src="docs/pantallas/ficha.webp" alt="Ficha de un juego" width="260"><br><b>Ficha del juego</b></td>
+<td align="center"><img src="docs/pantallas/sd.webp" alt="Archivos de la SD" width="260"><br><b>Archivos de la SD</b></td>
+<td align="center"><img src="docs/pantallas/ajustes.webp" alt="Ajustes" width="260"><br><b>Ajustes</b></td>
 </tr>
 </table>
 
