@@ -12,7 +12,21 @@
 
 </div>
 
-## Lo nuevo de la 5.6
+## Lo nuevo de la 5.7
+
+- **Carpetas nuevas.** La portada muestra sus juegos, y por dentro cada una tiene su color y su estilo.
+- **Wi-Fi rediseñado.** Red en uso, señal, tus 3 conexiones y prueba de Internet en una pantalla.
+- **Ajustes de la consola.** Abre los Ajustes originales de Nintendo desde ZynkUI.
+
+<table>
+<tr>
+<td align="center"><img src="docs/pantallas/carpetas.webp" alt="Carpeta abierta" width="260"><br><b>Carpetas</b></td>
+<td align="center"><img src="docs/pantallas/wifi.webp" alt="Pantalla de Wi-Fi" width="260"><br><b>Wi-Fi</b></td>
+<td align="center"><img src="docs/pantallas/consola.webp" alt="Ajustes de la consola" width="260"><br><b>Ajustes de la consola</b></td>
+</tr>
+</table>
+
+## También en ZynkUI
 
 - **Minimiza tus juegos.** Pulsa HOME, usa ZynkUI y vuelve a la partida donde la dejaste.
 - **Más rápido.** La lista, las imágenes, la tienda y la galería cargan en segundo plano.
