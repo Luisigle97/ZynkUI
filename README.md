@@ -77,6 +77,7 @@ ZynkUI es un proyecto creado, diseñado y mantenido por **[Luisigle97](https://g
 - **[Checkpoint](https://github.com/BernardoGiordano/Checkpoint)** (Bernardo Giordano, FlagBrew) y **[JKSM](https://github.com/J-D-K/JKSM)** (J-D-K), carpetas de partidas compatibles.
 - **[3dsdb](https://github.com/hax0kartik/3dsdb)** (hax0kartik).
 - **[quirc](https://github.com/dlbeer/quirc)** (Daniel Beer), **[stb_image](https://github.com/nothings/stb)** (Sean Barrett), **[curl](https://curl.se/)**, **[Mbed TLS](https://github.com/Mbed-TLS/mbedtls)** y **[zlib](https://zlib.net/)**.
+- **[Twemoji](https://github.com/jdecked/twemoji)** (gráficos de los emojis, CC-BY 4.0).
 - **[makerom](https://github.com/3DSGuy/Project_CTR)** (3DSGuy) y **bannertool** (Steveice10).
 
 ## Aviso
