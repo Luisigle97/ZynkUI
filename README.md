@@ -17,7 +17,11 @@
 - **Inicio.** Iconos de juego en pausa y de favorito, y carpetas que puedes mover, cada una con su fondo.
 - **Plaza.** Estados, emojis, y tarjetas, salas y chats a tu gusto. Edita y borra tus mensajes, y bloquea a quien quieras.
 - **Dibujo.** Lienzo nuevo con zoom, relleno, modo píxel, deshacer y rehacer. Tus dibujos se guardan en la SD.
-- **Moderación.** Los moderadores revisan los reportes desde la consola.
+- **Moderación.** Los moderadores revisan los reportes desde la consola y llevan su insignia en la tarjeta y el chat.
+- **Mensajes nuevos.** Cada sala muestra cuántos te faltan por leer.
+- **Partidas en Google Drive.** Conecta tu cuenta con un código QR y respalda o restaura tus partidas. Cada una se guarda con el nombre del juego.
+
+La **5.8.2** también corrige el congelamiento al cambiar el marco de la tarjeta. Actualiza si tienes la 5.8.0.
 
 <table>
 <tr>
@@ -94,6 +98,6 @@ Proyecto no oficial, sin relación con Nintendo. No incluye juegos ni archivos c
 
 ## English
 
-ZynkUI is a new HOME menu for every Nintendo 3DS and 2DS. Pause a game with HOME and come back to it, browse homebrew while downloads run, chat with friends, and give each game its own logo and background. Version 5.8 adds statuses, emojis, custom cards and rooms, movable folders and a new drawing canvas.
+ZynkUI is a new HOME menu for every Nintendo 3DS and 2DS. Pause a game with HOME and come back to it, browse homebrew while downloads run, chat with friends, and give each game its own logo and background. Version 5.8 adds statuses, emojis, custom cards and rooms, movable folders, a new drawing canvas and game save backups to your own Google Drive.
 
 You need **Luma3DS 13.5**. Install [`ZynkUI_Manager.cia`](https://github.com/Luisigle97/ZynkUI/releases/latest/download/ZynkUI_Manager.cia) with FBI, open **ZynkUI Manager**, choose **Instalar el menú HOME** and restart. It lives on the SD card, and the Manager can switch it off at any time.
