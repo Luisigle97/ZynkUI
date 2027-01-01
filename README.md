@@ -7,12 +7,13 @@
 <a href="https://github.com/Luisigle97/ZynkUI/releases/latest/download/ZynkUI_Manager.cia"><img src="docs/readme/b-descargar.png" alt="Descargar ZynkUI" height="44"></a>
 <a href="https://zynkui.online/discord"><img src="docs/readme/b-discord.png" alt="Entrar al Discord" height="44"></a>
 <a href="https://zynkui.online/"><img src="docs/readme/b-web.png" alt="Página web" height="44"></a>
+<a href="README.en.md"><img src="docs/readme/b-english.png" alt="Read this page in English" height="44"></a>
 
 <a href="https://github.com/Luisigle97/ZynkUI/releases/latest"><img src="https://img.shields.io/github/v/release/Luisigle97/ZynkUI?label=versi%C3%B3n&color=39bf73" alt="Última versión"></a>
 <a href="https://github.com/Luisigle97/ZynkUI/releases"><img src="https://img.shields.io/github/downloads/Luisigle97/ZynkUI/total?label=descargas&color=22b6e6" alt="Descargas"></a>
 <img src="https://img.shields.io/badge/Luma3DS-13.5-f26a4c" alt="Necesita Luma3DS 13.5">
 
-**[Instalar](#instalar) · [Novedades](#lo-nuevo-de-la-590) · [Funciones](#qué-puedes-hacer) · [Discord](#comunidad) · [English](#english)**
+**[Instalar](#instalar) · [Novedades](#lo-nuevo-de-la-590) · [Funciones](#qué-puedes-hacer) · [Discord](#comunidad) · [English](README.en.md)**
 
 </div>
 
@@ -143,16 +144,4 @@ Proyecto no oficial, sin relación con Nintendo. No incluye juegos ni archivos c
 
 ## English
 
-**ZynkUI is a free HOME menu for every Nintendo 3DS and 2DS.** Press HOME to pause a 3DS game, chat or browse homebrew, and go back to where you left it.
-
-- 📁 Folders, logos, backgrounds and banner sounds for your games
-- 💬 Chat rooms by language, GIFs (Powered by KLIPY), drawings and private messages
-- 🛍️ Homebrew store that keeps downloading while you use the menu
-- ☁️ Saves, photos and videos backed up to your own Google Drive
-- 📷 Camera, gallery and QR reader
-
-**Install:** you need **Luma3DS 13.5** and **FBI**. Scan the [QR code](#instalar) with FBI, or install [`ZynkUI_Manager.cia`](https://github.com/Luisigle97/ZynkUI/releases/latest/download/ZynkUI_Manager.cia). Open **ZynkUI Manager**, choose **Instalar el menú HOME** and press **R**. It lives on the SD card. To go back to Nintendo's menu, power on holding **L + R + START**.
-
-**Good to know:** DS and GBA games can't be paused. On Old 3DS and 2DS it was tested in an emulator, not yet on a real console. In 5.9.0, **Desinstalar** (uninstall) also deletes your Plaza account and the save copies on the SD card, so copy `community.ini` and `saves_emergency` from `/3ds/ZynkUI` first. Updating does not need it.
-
-**Help and betas:** [join the Discord](https://zynkui.online/discord).
+**[Read the full page in English](README.en.md)**: features, installation, help and credits.
