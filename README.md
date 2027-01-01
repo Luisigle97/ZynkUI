@@ -85,6 +85,9 @@ ZynkUI cambia el menú HOME de tu consola. Pulsa **HOME** para pausar un juego d
 > [!WARNING]
 > **Desinstalar** en la 5.9.0 también borra tu cuenta de la Plaza y las copias de partidas de la SD. Antes, copia `community.ini` y `saves_emergency` de `/3ds/ZynkUI`. Para actualizar no hace falta desinstalar.
 
+> [!TIP]
+> ¿La consola no pasa del logo o quieres volver a otra versión? [**ZynkUI Reparar SD**](https://zynkui.online/#reparar) lo arregla desde tu PC con Windows. Está en beta: copia toda tu SD antes de usarlo.
+
 ## Lo nuevo de la 5.9.0
 
 - 🌎 **Banderas en las salas**, según su idioma.

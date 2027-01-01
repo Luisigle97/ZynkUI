@@ -86,6 +86,9 @@ Can't scan it? Copy [`ZynkUI_Manager.cia`](https://github.com/Luisigle97/ZynkUI/
 > [!WARNING]
 > In 5.9.0, **Desinstalar** (uninstall) also deletes your Plaza account and the save copies on the SD card. Copy `community.ini` and `saves_emergency` from `/3ds/ZynkUI` first. You don't need to uninstall to update.
 
+> [!TIP]
+> Stuck on the logo, or want another version? [**ZynkUI Reparar SD**](https://zynkui.online/en/#reparar) fixes it from your Windows PC. It is a beta: copy your whole SD card first.
+
 ## New in 5.9.0
 
 - 🌎 **Flags on the chat rooms**, one for each language.
