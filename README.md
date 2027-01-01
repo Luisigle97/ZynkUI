@@ -12,7 +12,13 @@
 
 </div>
 
-## Lo nuevo de la 5.8.9
+## Lo nuevo de la 5.9.0
+
+- **Banderas en las salas.** Cada sala de la Plaza muestra la de su idioma.
+- **Clave de SteamGridDB.** Se agrega, modifica y elimina desde Ajustes. [Guía](https://zynkui.online/steamgriddb.html).
+- **Tutorial** siempre visible la primera vez.
+
+### También en la 5.8.9
 
 - **Más rápido.** Los iconos aparecen junto con el menú, y los juegos de DS se abren con menos espera.
 - **Salas por idioma** en la Plaza: español, inglés y portugués.
@@ -108,6 +114,6 @@ Proyecto no oficial, sin relación con Nintendo. No incluye juegos ni archivos c
 
 ## English
 
-ZynkUI is a new HOME menu for every Nintendo 3DS and 2DS. Pause a game with HOME and come back to it, browse homebrew while downloads run, chat with friends, and give each game its own logo and background. Version 5.8 adds statuses, emojis, custom cards and rooms, movable folders, a new drawing canvas and game save backups to your own Google Drive. Version 5.8.9 adds Plaza rooms by language, photo and video backups, animated GIFs (Powered by KLIPY), reactions, quoted replies, read receipts and typing indicators.
+ZynkUI is a new HOME menu for every Nintendo 3DS and 2DS. Pause a game with HOME and come back to it, browse homebrew while downloads run, chat with friends, and give each game its own logo and background. Version 5.8 adds statuses, emojis, custom cards and rooms, movable folders, a new drawing canvas and game save backups to your own Google Drive. Version 5.8.9 adds Plaza rooms by language, photo and video backups, animated GIFs (Powered by KLIPY), reactions, quoted replies, read receipts and typing indicators. Version 5.9.0 adds language flags on the rooms, lets you add, change and delete your SteamGridDB key, and always shows the tutorial the first time.
 
 You need **Luma3DS 13.5**. Install [`ZynkUI_Manager.cia`](https://github.com/Luisigle97/ZynkUI/releases/latest/download/ZynkUI_Manager.cia) with FBI, open **ZynkUI Manager**, choose **Instalar el menú HOME** and restart. It lives on the SD card, and the Manager can switch it off at any time.
