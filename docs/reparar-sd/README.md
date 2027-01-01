@@ -1,10 +1,8 @@
 # Cómo usar ZynkUI Reparar SD
 
-**[Descargar para Windows](https://github.com/Luisigle97/ZynkUI/releases/latest/download/ZynkUI_Reparar_SD.exe)** · [English](README.en.md) · [Volver a ZynkUI](../../README.md)
+**[Descargar para Windows](https://github.com/Luisigle97/ZynkUI/releases/latest/download/ZynkUI_Reparar_SD.exe)** · [Hacerlo a mano](#hacerlo-a-mano-sin-el-programa) · [English](README.en.md) · [Volver a ZynkUI](../../README.md)
 
-Programa de Windows 10 y 11 para la tarjeta SD de la consola. No se instala: es un solo archivo .exe.
-
-> ✅ **Probado con una tarjeta real.** Luisigle97, autor de ZynkUI, lo usó con su propia tarjeta SD y todo fue bien. Cada tarjeta es distinta, así que copia antes al PC lo importante.
+Programa de Windows 10 y 11 para la tarjeta SD de la consola. No se instala: es un solo archivo .exe. Probado por el creador de ZynkUI con su propia SD: funciona bien. Antes de cambiar algo guarda una copia de esos archivos, así que puedes volver atrás.
 
 Necesitas una 3DS o 2DS que ya tenga custom firmware (Luma3DS).
 
@@ -31,6 +29,55 @@ En una SD que la consola todavía no ha usado para instalar aplicaciones, ZynkUI
 ## Volver a una versión anterior
 
 En «Versiones», pulsa «Volver a esta» en la que quieras. Tus carpetas, tu cuenta y tus ajustes se conservan.
+
+## Qué se copia antes de cambiar algo
+
+No hace falta copiar toda la SD. El programa guarda solo, antes de cada cambio, los archivos que va a tocar. Quedan en la SD, en `3ds/ZynkUI_copias`, en una carpeta con la fecha y la hora. Suelen ocupar unos 16 MB. Si no caben en la tarjeta, se quedan en el PC. ZynkUI Manager hace lo mismo desde la 5.9.2.
+
+Para volver atrás, abre «Copias» y pulsa «Deshacer». Empieza por la más reciente.
+
+Tus juegos, tus partidas y la carpeta `Nintendo 3DS` no se tocan. Si además quieres tu propia copia en el PC, basta con esto (es normal que falte algo de la lista):
+
+- `boot.firm` y `boot.3dsx`
+- `luma/config.ini` y la carpeta `luma/titles`
+- la carpeta `3ds/ZynkUI`
+- `cias/ZynkUI_Manager.cia`
+
+No compartas la carpeta `3ds/ZynkUI`: dentro está tu cuenta de la Plaza.
+
+Si Windows dice que la tarjeta tiene errores, copia también tus partidas antes de usar «Buscar errores», porque esa reparación puede quitar archivos dañados.
+
+## Hacerlo a mano, sin el programa
+
+Necesitas Luma3DS 13.5 y FBI en la consola.
+
+**Instalar o actualizar**
+
+1. Haz la copia de la lista de arriba.
+2. Descarga `ZynkUI_Manager.cia` desde la [última versión](https://github.com/Luisigle97/ZynkUI/releases/latest).
+3. Ponlo en la carpeta `cias` de la SD. Si no existe, créala.
+4. Expulsa la SD, ponla en la consola y enciéndela.
+5. Abre FBI, entra en SD > cias, elige el archivo y pulsa «Install CIA».
+6. Abre ZynkUI Manager y elige «Instalar el menú HOME» o «Actualizar el menú HOME».
+7. Pulsa R para reiniciar.
+
+Si sigue saliendo el menú de Nintendo, enciende la consola con SELECT pulsado, marca «Enable game patching» con A y pulsa START.
+
+**Volver a una versión anterior**
+
+Haz lo mismo con el `ZynkUI_Manager.cia` de la [versión que quieras](https://github.com/Luisigle97/ZynkUI/releases). En ZynkUI Manager, la opción puede llamarse «Volver a la versión de este Manager».
+
+**Volver al menú de Nintendo**
+
+- Desde la consola: enciéndela con L + R + START pulsados, o elige «Volver al menú de Nintendo» en ZynkUI Manager.
+- Desde el PC, si no pasa del logo: entra en `luma/titles` y busca las carpetas que tienen dentro `zynkui.txt`. En cada una, cambia el nombre de `code.bin` a `code.bin.off` y el de `exheader.bin` a `exheader.bin.off`. Cambia siempre los dos: con uno solo, la consola puede no arrancar. Para volver a ZynkUI, quita el `.off` a los dos.
+
+**Deshacer un cambio a mano**
+
+1. En `3ds/ZynkUI_copias`, abre la carpeta más reciente y luego `copia.txt`. Si alguna línea empieza por M, no sigas a mano: usa el programa.
+2. Borra de la SD los archivos de las líneas que empiezan por N. Son los que no existían antes.
+3. Copia todo lo que hay dentro de la carpeta `sd` a la raíz de la tarjeta y acepta reemplazar. Copia siempre todo, nunca un archivo suelto.
+4. Para ir más atrás, repite con la carpeta anterior, en orden.
 
 ## Qué hace cada página
 

@@ -87,13 +87,14 @@ Can't scan it? Copy [`ZynkUI_Manager.cia`](https://github.com/Luisigle97/ZynkUI/
 
 **ZynkUI Reparar SD** is a program for Windows 10 and 11. It installs or updates ZynkUI, repairs it if the console is stuck on the logo, and goes back to an earlier version. The author tested it with their own SD card and all went well.
 
-1. Copy your SD card to the PC, to be safe.
-2. Turn the console off and put the SD card in the PC.
-3. Download [`ZynkUI_Reparar_SD.exe`](https://github.com/Luisigle97/ZynkUI/releases/latest/download/ZynkUI_Reparar_SD.exe) and open it from the PC. Windows may show a warning because it is not signed: press **More info** and **Run anyway**.
-4. In **Status**, press **Repair all**. To install or change version, go to **Versions**.
-5. Press **Eject** and put the SD card back in the console.
+1. Turn the console off and put the SD card in the PC.
+2. Download [`ZynkUI_Reparar_SD.exe`](https://github.com/Luisigle97/ZynkUI/releases/latest/download/ZynkUI_Reparar_SD.exe) and open it from the PC. Windows may show a warning because it is not signed: press **More info** and **Run anyway**.
+3. In **Status**, press **Repair all**. To install or change version, go to **Versions**.
+4. Press **Eject** and put the SD card back in the console.
 
-**[Read the full tutorial](docs/reparar-sd/README.en.md)**
+You don't need to copy the whole card: before each change, the program saves only the files it will touch in `3ds/ZynkUI_copias`. To go back, open **Copies** and press **Undo**.
+
+**[Read the full tutorial](docs/reparar-sd/README.en.md)** · **[Do it by hand, without the program](docs/reparar-sd/README.en.md#by-hand-without-the-program)**
 
 ## New in 5.9.2
 

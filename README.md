@@ -86,13 +86,14 @@ ZynkUI cambia el menú HOME de tu consola. Pulsa **HOME** para pausar un juego d
 
 **ZynkUI Reparar SD** es un programa para Windows 10 y 11. Instala o actualiza ZynkUI, lo repara si la consola no pasa del logo y vuelve a una versión anterior. El autor lo probó con su propia SD y todo fue bien.
 
-1. Copia tu SD al PC, por seguridad.
-2. Apaga la consola y pon la SD en el PC.
-3. Descarga [`ZynkUI_Reparar_SD.exe`](https://github.com/Luisigle97/ZynkUI/releases/latest/download/ZynkUI_Reparar_SD.exe) y ábrelo desde el PC. Windows puede mostrar un aviso porque no está firmado: pulsa **Más información** y **Ejecutar de todas formas**.
-4. En **Estado**, pulsa **Reparar todo**. Para instalar o cambiar de versión, entra en **Versiones**.
-5. Pulsa **Expulsar** y devuelve la SD a la consola.
+1. Apaga la consola y pon la SD en el PC.
+2. Descarga [`ZynkUI_Reparar_SD.exe`](https://github.com/Luisigle97/ZynkUI/releases/latest/download/ZynkUI_Reparar_SD.exe) y ábrelo desde el PC. Windows puede mostrar un aviso porque no está firmado: pulsa **Más información** y **Ejecutar de todas formas**.
+3. En **Estado**, pulsa **Reparar todo**. Para instalar o cambiar de versión, entra en **Versiones**.
+4. Pulsa **Expulsar** y devuelve la SD a la consola.
 
-**[Ver el tutorial completo](docs/reparar-sd/README.md)**
+No hace falta copiar toda la SD: antes de cada cambio, el programa guarda en `3ds/ZynkUI_copias` solo los archivos que va a tocar. Para volver atrás, abre **Copias** y pulsa **Deshacer**.
+
+**[Ver el tutorial completo](docs/reparar-sd/README.md)** · **[Hacerlo a mano, sin el programa](docs/reparar-sd/README.md#hacerlo-a-mano-sin-el-programa)**
 
 ## Lo nuevo de la 5.9.2
 

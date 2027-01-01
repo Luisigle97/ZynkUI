@@ -40,4 +40,4 @@ Si eres titular de derechos y quieres que se retire algo, escribe a contacto@zyn
 
 ## Sin garantía
 
-ZynkUI se ofrece tal cual, sin garantía, y lo usas bajo tu responsabilidad. Copia tu SD antes de instalarlo.
+ZynkUI se ofrece tal cual, sin garantía, y lo usas bajo tu responsabilidad. Guarda antes una copia de los archivos que te importen.
