@@ -1,0 +1,1 @@
+try{const t=localStorage.getItem("zynkui_theme_v52");"light"!==t&&"dark"!==t||(document.documentElement.dataset.theme=t)}catch(t){}
