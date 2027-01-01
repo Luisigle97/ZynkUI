@@ -82,8 +82,17 @@ ZynkUI cambia el menú HOME de tu consola. Pulsa **HOME** para pausar un juego d
 > [!NOTE]
 > Los juegos de DS y GBA no se pueden pausar: la consola se reinicia para abrirlos. En Old 3DS y 2DS está probado en emulador, todavía no en una consola real.
 
-> [!TIP]
-> ¿La consola no pasa del logo o quieres volver a otra versión? [**ZynkUI Reparar SD**](https://zynkui.online/#reparar) lo arregla desde tu PC con Windows. Copia toda tu SD antes de usarlo.
+## Reparar la SD desde el PC
+
+**ZynkUI Reparar SD** es un programa para Windows 10 y 11. Instala o actualiza ZynkUI, lo repara si la consola no pasa del logo y vuelve a una versión anterior.
+
+1. Copia tu SD al PC, por seguridad.
+2. Apaga la consola y pon la SD en el PC.
+3. Descarga [`ZynkUI_Reparar_SD.exe`](https://github.com/Luisigle97/ZynkUI/releases/latest/download/ZynkUI_Reparar_SD.exe) y ábrelo desde el PC. Windows puede mostrar un aviso porque no está firmado: pulsa **Más información** y **Ejecutar de todas formas**.
+4. En **Estado**, pulsa **Reparar todo**. Para instalar o cambiar de versión, entra en **Versiones**.
+5. Pulsa **Expulsar** y devuelve la SD a la consola.
+
+**[Ver el tutorial completo](docs/reparar-sd/README.md)**
 
 ## Lo nuevo de la 5.9.2
 
@@ -145,13 +154,21 @@ ZynkUI es un proyecto creado, diseñado y mantenido por **[Luisigle97](https://g
 - **[KLIPY](https://klipy.com/)**, GIF del chat.
 - **[country-flag-icons](https://github.com/catamphetamine/country-flag-icons)** e **[i18n-iso-countries](https://github.com/michaelwittig/node-i18n-iso-countries)** (MIT), banderas y nombres de países.
 - **[Twemoji](https://github.com/jdecked/twemoji)** (gráficos de los emojis, CC-BY 4.0).
+- **[Certificados raíz de Mozilla](https://curl.se/docs/caextract.html)** (MPL 2.0), para las conexiones seguras.
 - **[makerom](https://github.com/3DSGuy/Project_CTR)** (3DSGuy) y **bannertool** (Steveice10).
 
 </details>
 
 ## Aviso
 
-Proyecto no oficial, sin relación con Nintendo. No incluye juegos ni archivos con derechos de autor. Los nombres y las imágenes de los juegos pertenecen a sus dueños. Consulta [`NOTICE.md`](NOTICE.md) para la autoría y las condiciones de uso.
+Proyecto no oficial, sin relación con Nintendo. Nintendo, Nintendo 3DS, Nintendo 2DS y los nombres de los juegos son marcas de sus titulares.
+
+- **Sin piratería.** ZynkUI no incluye ni ofrece juegos, claves ni firmware de Nintendo. Usa solo copias de juegos que sean tuyas.
+- **Imágenes de juegos.** Las que se ven en las capturas pertenecen a sus dueños y solo muestran cómo funciona el menú.
+- **Bajo tu responsabilidad.** ZynkUI se ofrece tal cual, sin garantía. Modificar la consola puede anular su garantía o incumplir las condiciones de Nintendo.
+- **Titulares de derechos.** Para pedir que se retire algo, escribe a contacto@zynkui.online.
+
+[Autoría y condiciones](NOTICE.md) · [Licencias de otros proyectos](LICENCIAS.md) · [Aviso legal](https://zynkui.online/aviso-legal.html) · [Privacidad](https://zynkui.online/privacidad.html)
 
 ## English
 
