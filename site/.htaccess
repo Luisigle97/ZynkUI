@@ -11,6 +11,7 @@ ErrorDocument 404 /404.html
     RewriteCond %{THE_REQUEST} \s/+(en/)?index\.html[\s?]
     RewriteRule ^(en/)?index\.html$ /$1 [L,R=301]
     RewriteRule (^|/)\.(?!well-known) - [F]
+    RewriteRule ^(en/)?discord/?$ https://api.zynkui.online/discord.php [L,R=302]
 </IfModule>
 
 <IfModule mod_mime.c>
