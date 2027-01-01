@@ -4,7 +4,7 @@
 
 A Windows 10 and 11 program for the SD card of the console. There is nothing to install: it is a single .exe file.
 
-> ✅ **Tested on a real console.** Luisigle97, the author of ZynkUI, used it with their own SD card and all went well. Every card is different, so copy what matters to the PC first.
+> ✅ **Tested with a real card.** Luisigle97, the author of ZynkUI, used it with their own SD card and all went well. Every card is different, so copy what matters to the PC first.
 
 You need a 3DS or 2DS that already has custom firmware (Luma3DS).
 

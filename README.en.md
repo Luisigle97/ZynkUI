@@ -85,7 +85,7 @@ Can't scan it? Copy [`ZynkUI_Manager.cia`](https://github.com/Luisigle97/ZynkUI/
 
 ## Repair the SD card from your PC
 
-**ZynkUI Reparar SD** is a program for Windows 10 and 11. It installs or updates ZynkUI, repairs it if the console is stuck on the logo, and goes back to an earlier version. The author tested it with their own SD card and console, and all went well.
+**ZynkUI Reparar SD** is a program for Windows 10 and 11. It installs or updates ZynkUI, repairs it if the console is stuck on the logo, and goes back to an earlier version. The author tested it with their own SD card and all went well.
 
 1. Copy your SD card to the PC, to be safe.
 2. Turn the console off and put the SD card in the PC.
