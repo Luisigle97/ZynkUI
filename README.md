@@ -21,22 +21,12 @@
 - **Mensajes nuevos.** Cada sala muestra cuántos te faltan por leer.
 - **Partidas en Google Drive.** Conecta tu cuenta con un código QR y respalda o restaura tus partidas. Cada una se guarda con el nombre del juego. [Guía con video](https://zynkui.online/drive-setup.html).
 
-### Nuevo en la 5.8.4
-
-- **GIF animados** en salas y mensajes privados, con buscador. Powered by KLIPY.
-- **Reacciones, respuestas citando, «Visto» y «Escribiendo…».**
-- **Comparte apps** de la Tienda con una sala o un amigo.
-- **DS, DSiWare y TWiLight Menu++** aparecen en el menú.
-- **Moderación más justa** y protección contra spam.
+La **5.8.2** también corrige el congelamiento al cambiar el marco de la tarjeta. Actualiza si tienes la 5.8.0.
 
 <table>
 <tr>
 <td align="center"><img src="docs/pantallas/favoritos.webp" alt="Juego favorito y carpetas" width="260"><br><b>Favoritos y carpetas</b></td>
 <td align="center"><img src="docs/pantallas/tarjetas.webp" alt="Amigos con su tarjeta" width="260"><br><b>Tarjetas y estados</b></td>
-<td align="center"><img src="docs/pantallas/gif.webp" alt="Un GIF en el chat" width="260"><br><b>GIF en el chat</b></td>
-</tr>
-<tr>
-<td align="center"><img src="docs/pantallas/reacciones.webp" alt="Reacciones y respuestas" width="260"><br><b>Reacciones y citas</b></td>
 <td align="center"><img src="docs/pantallas/salas.webp" alt="Aspecto de una sala" width="260"><br><b>Salas a tu gusto</b></td>
 </tr>
 </table>
@@ -110,6 +100,6 @@ Proyecto no oficial, sin relación con Nintendo. No incluye juegos ni archivos c
 
 ## English
 
-ZynkUI is a new HOME menu for every Nintendo 3DS and 2DS. Pause a game with HOME and come back to it, browse homebrew while downloads run, chat with friends, and give each game its own logo and background. Version 5.8 adds statuses, emojis, custom cards and rooms, movable folders, a new drawing canvas and game save backups to your own Google Drive. Version 5.8.4 adds animated GIFs (Powered by KLIPY), reactions, quoted replies, read receipts and typing indicators.
+ZynkUI is a new HOME menu for every Nintendo 3DS and 2DS. Pause a game with HOME and come back to it, browse homebrew while downloads run, chat with friends, and give each game its own logo and background. Version 5.8 adds statuses, emojis, custom cards and rooms, movable folders, a new drawing canvas and game save backups to your own Google Drive.
 
 You need **Luma3DS 13.5**. Install [`ZynkUI_Manager.cia`](https://github.com/Luisigle97/ZynkUI/releases/latest/download/ZynkUI_Manager.cia) with FBI, open **ZynkUI Manager**, choose **Instalar el menú HOME** and restart. It lives on the SD card, and the Manager can switch it off at any time.
