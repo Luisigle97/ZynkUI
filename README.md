@@ -13,7 +13,7 @@
 <a href="https://github.com/Luisigle97/ZynkUI/releases"><img src="https://img.shields.io/github/downloads/Luisigle97/ZynkUI/total?label=descargas&color=22b6e6" alt="Descargas"></a>
 <img src="https://img.shields.io/badge/Luma3DS-13.5-f26a4c" alt="Necesita Luma3DS 13.5">
 
-**[Instalar](#instalar) · [Novedades](#lo-nuevo-de-la-590) · [Funciones](#qué-puedes-hacer) · [Discord](#comunidad) · [English](README.en.md)**
+**[Instalar](#instalar) · [Novedades](#lo-nuevo-de-la-592) · [Funciones](#qué-puedes-hacer) · [Discord](#comunidad) · [English](README.en.md)**
 
 </div>
 
@@ -82,17 +82,25 @@ ZynkUI cambia el menú HOME de tu consola. Pulsa **HOME** para pausar un juego d
 > [!NOTE]
 > Los juegos de DS y GBA no se pueden pausar: la consola se reinicia para abrirlos. En Old 3DS y 2DS está probado en emulador, todavía no en una consola real.
 
-> [!WARNING]
-> **Desinstalar** en la 5.9.0 también borra tu cuenta de la Plaza y las copias de partidas de la SD. Antes, copia `community.ini` y `saves_emergency` de `/3ds/ZynkUI`. Para actualizar no hace falta desinstalar.
-
 > [!TIP]
-> ¿La consola no pasa del logo o quieres volver a otra versión? [**ZynkUI Reparar SD**](https://zynkui.online/#reparar) lo arregla desde tu PC con Windows. Está en beta: copia toda tu SD antes de usarlo.
+> ¿La consola no pasa del logo o quieres volver a otra versión? [**ZynkUI Reparar SD**](https://zynkui.online/#reparar) lo arregla desde tu PC con Windows. Copia toda tu SD antes de usarlo.
 
-## Lo nuevo de la 5.9.0
+## Lo nuevo de la 5.9.2
+
+- 📶 **Wi-Fi al encender**: pide la conexión mientras sale el logo y reintenta enseguida.
+- 🔄 **Actualizador más seguro**: reintenta solo, continúa donde se quedó y tiene un segundo servidor. Si falla en tu versión anterior, instala la 5.9.2 con el QR de arriba.
+- 💾 **Copias en la SD**: antes de cada cambio, Manager guarda en `3ds/ZynkUI_copias` solo lo que va a cambiar. [ZynkUI Reparar SD](https://zynkui.online/#reparar) las restaura.
+- 🛡️ **Desinstalar conserva** tu cuenta de la Plaza y las copias de partidas.
+- 📢 **Sala Novedades** en la Plaza, y un fondo para cada sala.
+
+<details>
+<summary><b>También en la 5.9.0</b></summary>
 
 - 🌎 **Banderas en las salas**, según su idioma.
 - 🔑 **Clave de SteamGridDB**: agrégala, modifícala o elimínala desde Ajustes. [Guía](https://zynkui.online/steamgriddb.html).
 - 📖 **Tutorial** siempre visible la primera vez.
+
+</details>
 
 <details>
 <summary><b>También en la 5.8.9</b></summary>

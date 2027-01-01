@@ -13,7 +13,7 @@
 <a href="https://github.com/Luisigle97/ZynkUI/releases"><img src="https://img.shields.io/github/downloads/Luisigle97/ZynkUI/total?label=downloads&color=22b6e6" alt="Downloads"></a>
 <img src="https://img.shields.io/badge/Luma3DS-13.5-f26a4c" alt="Needs Luma3DS 13.5">
 
-**[Install](#install) · [What's new](#new-in-590) · [Features](#what-you-can-do) · [Discord](#community) · [Español](README.md)**
+**[Install](#install) · [What's new](#new-in-592) · [Features](#what-you-can-do) · [Discord](#community) · [Español](README.md)**
 
 </div>
 
@@ -83,17 +83,25 @@ Can't scan it? Copy [`ZynkUI_Manager.cia`](https://github.com/Luisigle97/ZynkUI/
 > [!NOTE]
 > DS and GBA games can't be paused: the console restarts to open them. On Old 3DS and 2DS, ZynkUI was tested in an emulator, not yet on a real console.
 
-> [!WARNING]
-> In 5.9.0, **Desinstalar** (uninstall) also deletes your Plaza account and the save copies on the SD card. Copy `community.ini` and `saves_emergency` from `/3ds/ZynkUI` first. You don't need to uninstall to update.
-
 > [!TIP]
-> Stuck on the logo, or want another version? [**ZynkUI Reparar SD**](https://zynkui.online/en/#reparar) fixes it from your Windows PC. It is a beta: copy your whole SD card first.
+> Stuck on the logo, or want another version? [**ZynkUI Reparar SD**](https://zynkui.online/en/#reparar) fixes it from your Windows PC. Copy your whole SD card first.
 
-## New in 5.9.0
+## New in 5.9.2
+
+- 📶 **Wi-Fi at power on**: it asks for the connection while the logo plays and tries again right away.
+- 🔄 **A safer updater**: it tries again by itself, goes on from where it stopped and has a second server. If it fails in your older version, install 5.9.2 with the QR code above.
+- 💾 **Copies on the SD card**: before each change, the Manager saves only what it will change in `3ds/ZynkUI_copias`. [ZynkUI Reparar SD](https://zynkui.online/en/#reparar) restores them.
+- 🛡️ **Uninstalling keeps** your Plaza account and your save copies.
+- 📢 **News room** in the Plaza, and a background for each room.
+
+<details>
+<summary><b>Also in 5.9.0</b></summary>
 
 - 🌎 **Flags on the chat rooms**, one for each language.
 - 🔑 **SteamGridDB key**: add, change or delete it from Settings. [Guide](https://zynkui.online/en/steamgriddb.html).
 - 📖 **Tutorial** that always opens the first time.
+
+</details>
 
 <details>
 <summary><b>Also in 5.8.9</b></summary>
