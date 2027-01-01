@@ -84,7 +84,7 @@ ZynkUI cambia el menú HOME de tu consola. Pulsa **HOME** para pausar un juego d
 
 ## Reparar la SD desde el PC
 
-**ZynkUI Reparar SD** es un programa para Windows 10 y 11. Instala o actualiza ZynkUI, lo repara si la consola no pasa del logo y vuelve a una versión anterior.
+**ZynkUI Reparar SD** es un programa para Windows 10 y 11. Instala o actualiza ZynkUI, lo repara si la consola no pasa del logo y vuelve a una versión anterior. El autor lo probó con su propia SD y su consola, y todo fue bien.
 
 1. Copia tu SD al PC, por seguridad.
 2. Apaga la consola y pon la SD en el PC.

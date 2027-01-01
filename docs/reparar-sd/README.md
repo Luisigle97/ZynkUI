@@ -2,7 +2,9 @@
 
 **[Descargar para Windows](https://github.com/Luisigle97/ZynkUI/releases/latest/download/ZynkUI_Reparar_SD.exe)** · [English](README.en.md) · [Volver a ZynkUI](../../README.md)
 
-Programa de Windows 10 y 11 para la tarjeta SD de la consola. No se instala: es un solo archivo .exe. Todavía no se ha probado con muchas tarjetas, así que copia antes la SD al PC.
+Programa de Windows 10 y 11 para la tarjeta SD de la consola. No se instala: es un solo archivo .exe.
+
+> ✅ **Probado en una consola real.** Luisigle97, autor de ZynkUI, lo usó con su propia tarjeta SD y todo fue bien. Cada tarjeta es distinta, así que copia antes al PC lo importante.
 
 Necesitas una 3DS o 2DS que ya tenga custom firmware (Luma3DS).
 
