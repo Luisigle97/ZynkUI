@@ -58,7 +58,7 @@ ZynkUI cambia el menú HOME de tu consola. Pulsa **HOME** para pausar un juego d
 
 <table>
 <tr>
-<td width="200" align="center"><img src="docs/qr-zynkui-manager.png" alt="Código QR del instalador" width="180"><br><sub>Escanéalo con <b>FBI</b></sub></td>
+<td width="200" align="center"><img src="docs/qr-zynkui-manager.png" alt="Código QR del instalador" width="180"><br><sub>Escanéalo con <b>FBI</b>,<br>no con el celular</sub></td>
 <td>
 
 1. En FBI, abre **Remote Install** y luego **Scan QR Code**. Escanea el código.
