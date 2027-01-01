@@ -12,27 +12,18 @@
 
 </div>
 
-## Lo nuevo de la 5.8
+## Lo nuevo de la 5.8.9
 
-- **Inicio.** Iconos de juego en pausa y de favorito, y carpetas que puedes mover, cada una con su fondo.
-- **Plaza.** Estados, emojis, y tarjetas, salas y chats a tu gusto. Edita y borra tus mensajes, y bloquea a quien quieras.
-- **Dibujo.** Lienzo nuevo con zoom, relleno, modo píxel, deshacer y rehacer. Tus dibujos se guardan en la SD.
-- **Moderación.** Los moderadores revisan los reportes desde la consola y llevan su insignia en la tarjeta y el chat.
-- **Mensajes nuevos.** Cada sala muestra cuántos te faltan por leer.
-- **Partidas en Google Drive.** Conecta tu cuenta con un código QR y respalda o restaura tus partidas. Cada una se guarda con el nombre del juego. [Guía con video](https://zynkui.online/drive-setup.html).
-
-### Nuevo en la 5.8.9
-
-- **Más rápido.** El menú enciende antes y los juegos de DS se abren con menos espera.
-- **Fotos y videos en Google Drive**, con subidas que continúan si se corta la conexión.
-- **Aviso de versión nueva** al encender.
-- **Un solo modo.** Todas las consolas usan el menú HOME, que minimiza y pausa los juegos de 3DS. Los de DS y GBA no se pueden pausar.
+- **Más rápido.** Los iconos aparecen junto con el menú, y los juegos de DS se abren con menos espera.
 - **Salas por idioma** en la Plaza: español, inglés y portugués.
-- **GIF animados** en salas y mensajes privados, con buscador. Powered by KLIPY.
-- **Reacciones, respuestas citando, «Visto» y «Escribiendo…».**
-- **Comparte apps** de la Tienda con una sala o un amigo.
+- **Chat.** GIF animados (Powered by KLIPY), reacciones, respuestas, «Visto» y «Escribiendo…». También puedes compartir apps de la Tienda.
+- **Google Drive.** Respalda partidas, fotos y videos, y continúa si se corta la conexión. [Guía con video](https://zynkui.online/drive-setup.html).
 - **DS, DSiWare y TWiLight Menu++** aparecen en el menú.
-- **Moderación más justa** y protección contra spam.
+- **Wi-Fi.** Muestra si está apagado y te deja encenderlo.
+- **Aviso de versión nueva** al encender.
+- **Un solo modo.** Todas las consolas usan el menú HOME, que minimiza y pausa los juegos de 3DS.
+
+> Los juegos de DS y GBA no se pueden pausar. En Old 3DS y 2DS está probado en emulador, todavía no en una consola real.
 
 <table>
 <tr>
@@ -49,7 +40,9 @@
 ## También en ZynkUI
 
 - **Minimiza tus juegos.** Pulsa HOME, usa ZynkUI y vuelve a la partida donde la dejaste.
-- **Carpetas** con su color, su estilo y sus juegos en la portada.
+- **Carpetas** con su color, su estilo y sus juegos en la portada, que puedes mover a cualquier lugar.
+- **Dibujo.** Lienzo con zoom, relleno, modo píxel, deshacer y rehacer.
+- **Tarjetas y estados** a tu gusto, y moderadores con su insignia.
 - **Wi-Fi y ajustes.** Red, señal y conexiones en una pantalla, y acceso a los Ajustes originales de Nintendo.
 - **Más rápido.** La lista, las imágenes, la tienda y la galería cargan en segundo plano.
 - **Logos, fondos y carátulas** para cada juego, y el sonido de su banner al pasar por encima.
