@@ -169,6 +169,7 @@ ZynkUI es un proyecto creado, diseñado y mantenido por **[Luisigle97](https://g
 - **[country-flag-icons](https://github.com/catamphetamine/country-flag-icons)** e **[i18n-iso-countries](https://github.com/michaelwittig/node-i18n-iso-countries)** (MIT), banderas y nombres de países.
 - **[Twemoji](https://github.com/jdecked/twemoji)** (gráficos de los emojis, CC-BY 4.0).
 - **[Certificados raíz de Mozilla](https://curl.se/docs/caextract.html)** (MPL 2.0), para las conexiones seguras.
+- **[OoT3D_Randomizer](https://github.com/gamestabled/OoT3D_Randomizer)**, investigación pública usada como referencia para los logros, y la letra **[Inter](https://github.com/rsms/inter)** (SIL OFL 1.1).
 - **[makerom](https://github.com/3DSGuy/Project_CTR)** (3DSGuy) y **bannertool** (Steveice10).
 
 </details>

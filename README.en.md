@@ -170,6 +170,7 @@ ZynkUI is created, designed and maintained by **[Luisigle97](https://github.com/
 - **[country-flag-icons](https://github.com/catamphetamine/country-flag-icons)** and **[i18n-iso-countries](https://github.com/michaelwittig/node-i18n-iso-countries)** (MIT), flags and country names.
 - **[Twemoji](https://github.com/jdecked/twemoji)** (emoji graphics, CC-BY 4.0).
 - **[Mozilla root certificates](https://curl.se/docs/caextract.html)** (MPL 2.0), for secure connections.
+- **[OoT3D_Randomizer](https://github.com/gamestabled/OoT3D_Randomizer)**, public research used as reference for the achievements, and the **[Inter](https://github.com/rsms/inter)** font (SIL OFL 1.1).
 - **[makerom](https://github.com/3DSGuy/Project_CTR)** (3DSGuy) and **bannertool** (Steveice10).
 
 </details>
