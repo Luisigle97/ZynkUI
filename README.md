@@ -95,13 +95,26 @@ No hace falta copiar toda la SD: antes de cada cambio, el programa guarda en `3d
 
 **[Ver el tutorial completo](docs/reparar-sd/README.md)** · **[Hacerlo a mano, sin el programa](docs/reparar-sd/README.md#hacerlo-a-mano-sin-el-programa)**
 
-## Lo nuevo de la 5.9.2
+## Lo nuevo de la 5.9.4
+
+- 🖼️ **Carátulas y pantallas**: ya no salen puntos de colores ni pantallas negras al cerrar y abrir la tapa.
+- 🎮 **Juegos nuevos**: lo que instalas con FBI u otra app aparece al volver a ZynkUI, sin reiniciar.
+- 🛡️ **Actualización más segura**: si se corta, no mezcla archivos. Si ZynkUI no enciende tres veces seguidas, vuelve solo el menú de Nintendo para repararlo desde ZynkUI Manager.
+- 🔧 **Aviso de Luma3DS desactualizado**: pregunta antes de actualizarlo y guarda una copia.
+- 👥 **Amigos de Pretendo** (en prueba): en la Plaza, pestaña Amigos, pulsa SELECT.
+- 📁 **Carpetas con fondo propio**, y arrastra iconos al borde para pasar de página.
+- 💬 **Chat**: mensajes anteriores, apps con icono para descargar y letras más legibles.
+
+<details>
+<summary><b>También en la 5.9.2</b></summary>
 
 - 📶 **Wi-Fi al encender**: pide la conexión mientras sale el logo y reintenta enseguida.
-- 🔄 **Actualizador más seguro**: reintenta solo, continúa donde se quedó y tiene un segundo servidor. Si falla en tu versión anterior, instala la 5.9.2 con el QR de arriba.
+- 🔄 **Actualizador más seguro**: reintenta solo, continúa donde se quedó y tiene un segundo servidor. Si falla en tu versión anterior, instala la última con el QR de arriba.
 - 💾 **Copias en la SD**: antes de cada cambio, Manager guarda en `3ds/ZynkUI_copias` solo lo que va a cambiar. [ZynkUI Reparar SD](https://zynkui.online/#reparar) las restaura.
 - 🛡️ **Desinstalar conserva** tu cuenta de la Plaza y las copias de partidas.
 - 📢 **Sala Novedades** en la Plaza, y un fondo para cada sala.
+
+</details>
 
 <details>
 <summary><b>También en la 5.9.0</b></summary>
